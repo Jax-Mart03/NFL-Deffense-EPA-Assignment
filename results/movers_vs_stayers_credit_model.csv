@@ -1,0 +1,25 @@
+Metric,Pos Group,Group,Players,Pearson r
+Credit /100 snaps,DL,Same team,530,0.477
+Credit /100 snaps,DL,Changed team,180,0.271
+Credit /100 snaps,LB,Same team,176,0.436
+Credit /100 snaps,LB,Changed team,72,0.361
+Credit /100 snaps,CB,Same team,253,0.169
+Credit /100 snaps,CB,Changed team,78,0.028
+Credit /100 snaps,S,Same team,238,0.323
+Credit /100 snaps,S,Changed team,86,0.195
+Shrunk vs pos avg /100,DL,Same team,530,0.439
+Shrunk vs pos avg /100,DL,Changed team,180,0.242
+Shrunk vs pos avg /100,LB,Same team,176,0.466
+Shrunk vs pos avg /100,LB,Changed team,72,0.353
+Shrunk vs pos avg /100,CB,Same team,253,0.116
+Shrunk vs pos avg /100,CB,Changed team,78,0.042
+Shrunk vs pos avg /100,S,Same team,238,0.335
+Shrunk vs pos avg /100,S,Changed team,86,0.201
+Plain events /100 (baseline),DL,Same team,530,0.423
+Plain events /100 (baseline),DL,Changed team,180,0.394
+Plain events /100 (baseline),LB,Same team,176,0.394
+Plain events /100 (baseline),LB,Changed team,72,0.479
+Plain events /100 (baseline),CB,Same team,253,0.418
+Plain events /100 (baseline),CB,Changed team,78,0.451
+Plain events /100 (baseline),S,Same team,238,0.453
+Plain events /100 (baseline),S,Changed team,86,0.428

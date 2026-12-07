@@ -1,0 +1,4 @@
+Next-season team outcome,Team-seasons,r: lineup value (prior-yr shrunk),r: lineup plain sacks+hits (prior-yr),r: team own prior-yr result,R2: prior result only,R2: prior result + lineup value,R2: prior result + lineup plain
+Team pass-rush points /100 dropbacks,128,0.207,0.28,0.124,0.015,0.044,0.078
+Team sack+hit rate /100 dropbacks,128,0.211,0.317,0.236,0.056,0.073,0.105
+Team defense EPA /100 dropbacks (all causes),128,0.144,0.195,0.098,0.01,0.024,0.039

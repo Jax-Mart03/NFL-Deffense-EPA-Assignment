@@ -1,0 +1,52 @@
+Metric,Group,Sample,Players,Pearson r,Spearman rho
+Pass-rush value /100 pass snaps,EDGE,All pairs,165,0.559,0.528
+Pass-rush value /100 pass snaps,EDGE,Same team,124,0.589,
+Pass-rush value /100 pass snaps,EDGE,Changed team,41,0.41,
+Pass-rush value /100 pass snaps,EDGE,2021->2022,38,0.65,0.585
+Pass-rush value /100 pass snaps,EDGE,2022->2023,41,0.513,0.545
+Pass-rush value /100 pass snaps,EDGE,2023->2024,48,0.613,0.558
+Pass-rush value /100 pass snaps,EDGE,2024->2025,38,0.509,0.464
+Pass-rush value /100 pass snaps,IDL,All pairs,114,0.346,0.336
+Pass-rush value /100 pass snaps,IDL,Same team,95,0.325,
+Pass-rush value /100 pass snaps,IDL,Changed team,19,0.345,
+Pass-rush value /100 pass snaps,IDL,2021->2022,31,0.404,0.336
+Pass-rush value /100 pass snaps,IDL,2022->2023,34,0.399,0.372
+Pass-rush value /100 pass snaps,IDL,2023->2024,24,0.155,0.07
+Pass-rush value /100 pass snaps,IDL,2024->2025,25,0.422,0.4
+Pass-rush value /100 pass snaps,All DL,All pairs,279,0.552,0.516
+Pass-rush value /100 pass snaps,All DL,Same team,219,0.556,
+Pass-rush value /100 pass snaps,All DL,Changed team,60,0.53,
+Shrunk vs group avg /100,EDGE,All pairs,165,0.505,0.475
+Shrunk vs group avg /100,EDGE,Same team,124,0.527,
+Shrunk vs group avg /100,EDGE,Changed team,41,0.395,
+Shrunk vs group avg /100,EDGE,2021->2022,38,0.687,0.622
+Shrunk vs group avg /100,EDGE,2022->2023,41,0.541,0.559
+Shrunk vs group avg /100,EDGE,2023->2024,48,0.529,0.59
+Shrunk vs group avg /100,EDGE,2024->2025,38,0.378,0.381
+Shrunk vs group avg /100,IDL,All pairs,114,0.367,0.358
+Shrunk vs group avg /100,IDL,Same team,95,0.336,
+Shrunk vs group avg /100,IDL,Changed team,19,0.432,
+Shrunk vs group avg /100,IDL,2021->2022,31,0.207,0.241
+Shrunk vs group avg /100,IDL,2022->2023,34,0.48,0.458
+Shrunk vs group avg /100,IDL,2023->2024,24,0.272,0.175
+Shrunk vs group avg /100,IDL,2024->2025,25,0.432,0.438
+Shrunk vs group avg /100,All DL,All pairs,279,0.474,0.437
+Shrunk vs group avg /100,All DL,Same team,219,0.484,
+Shrunk vs group avg /100,All DL,Changed team,60,0.395,
+Plain sacks+hits /100 (baseline),EDGE,All pairs,165,0.636,0.61
+Plain sacks+hits /100 (baseline),EDGE,Same team,124,0.668,
+Plain sacks+hits /100 (baseline),EDGE,Changed team,41,0.475,
+Plain sacks+hits /100 (baseline),EDGE,2021->2022,38,0.702,0.663
+Plain sacks+hits /100 (baseline),EDGE,2022->2023,41,0.704,0.702
+Plain sacks+hits /100 (baseline),EDGE,2023->2024,48,0.619,0.602
+Plain sacks+hits /100 (baseline),EDGE,2024->2025,38,0.571,0.522
+Plain sacks+hits /100 (baseline),IDL,All pairs,114,0.457,0.434
+Plain sacks+hits /100 (baseline),IDL,Same team,95,0.442,
+Plain sacks+hits /100 (baseline),IDL,Changed team,19,0.54,
+Plain sacks+hits /100 (baseline),IDL,2021->2022,31,0.318,0.463
+Plain sacks+hits /100 (baseline),IDL,2022->2023,34,0.371,0.274
+Plain sacks+hits /100 (baseline),IDL,2023->2024,24,0.393,0.456
+Plain sacks+hits /100 (baseline),IDL,2024->2025,25,0.679,0.657
+Plain sacks+hits /100 (baseline),All DL,All pairs,279,0.593,0.57
+Plain sacks+hits /100 (baseline),All DL,Same team,219,0.6,
+Plain sacks+hits /100 (baseline),All DL,Changed team,60,0.552,

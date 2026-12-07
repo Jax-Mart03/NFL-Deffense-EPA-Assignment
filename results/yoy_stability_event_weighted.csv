@@ -1,0 +1,61 @@
+Metric,Pos Group,Season pair,Players,Pearson r,Spearman rho
+Event value /100 snaps,DL,All pairs,710,0.412,0.424
+Event value /100 snaps,DL,2021->2022,182,0.398,0.401
+Event value /100 snaps,DL,2022->2023,183,0.434,0.445
+Event value /100 snaps,DL,2023->2024,175,0.42,0.4
+Event value /100 snaps,DL,2024->2025,170,0.403,0.447
+Event value /100 snaps,LB,All pairs,248,0.219,0.273
+Event value /100 snaps,LB,2021->2022,60,0.339,0.329
+Event value /100 snaps,LB,2022->2023,65,0.206,0.312
+Event value /100 snaps,LB,2023->2024,58,0.307,0.377
+Event value /100 snaps,LB,2024->2025,65,0.043,0.091
+Event value /100 snaps,CB,All pairs,331,0.223,0.213
+Event value /100 snaps,CB,2021->2022,79,0.308,0.251
+Event value /100 snaps,CB,2022->2023,86,0.118,0.069
+Event value /100 snaps,CB,2023->2024,80,0.304,0.309
+Event value /100 snaps,CB,2024->2025,86,0.191,0.188
+Event value /100 snaps,S,All pairs,324,0.298,0.305
+Event value /100 snaps,S,2021->2022,80,0.231,0.24
+Event value /100 snaps,S,2022->2023,81,0.308,0.286
+Event value /100 snaps,S,2023->2024,81,0.281,0.285
+Event value /100 snaps,S,2024->2025,82,0.375,0.404
+Shrunk event value vs pos avg /100,DL,All pairs,710,0.281,0.278
+Shrunk event value vs pos avg /100,DL,2021->2022,182,0.393,0.422
+Shrunk event value vs pos avg /100,DL,2022->2023,183,0.435,0.457
+Shrunk event value vs pos avg /100,DL,2023->2024,175,,
+Shrunk event value vs pos avg /100,DL,2024->2025,170,,
+Shrunk event value vs pos avg /100,LB,All pairs,248,0.251,0.261
+Shrunk event value vs pos avg /100,LB,2021->2022,60,0.345,0.297
+Shrunk event value vs pos avg /100,LB,2022->2023,65,0.235,0.294
+Shrunk event value vs pos avg /100,LB,2023->2024,58,0.318,0.366
+Shrunk event value vs pos avg /100,LB,2024->2025,65,0.122,0.115
+Shrunk event value vs pos avg /100,CB,All pairs,331,0.109,0.064
+Shrunk event value vs pos avg /100,CB,2021->2022,79,,
+Shrunk event value vs pos avg /100,CB,2022->2023,86,,
+Shrunk event value vs pos avg /100,CB,2023->2024,80,,
+Shrunk event value vs pos avg /100,CB,2024->2025,86,0.25,0.206
+Shrunk event value vs pos avg /100,S,All pairs,324,0.291,0.317
+Shrunk event value vs pos avg /100,S,2021->2022,80,0.245,0.243
+Shrunk event value vs pos avg /100,S,2022->2023,81,0.27,0.317
+Shrunk event value vs pos avg /100,S,2023->2024,81,0.258,0.27
+Shrunk event value vs pos avg /100,S,2024->2025,82,0.396,0.432
+Plain events /100 (baseline),DL,All pairs,710,0.425,0.452
+Plain events /100 (baseline),DL,2021->2022,182,0.386,0.404
+Plain events /100 (baseline),DL,2022->2023,183,0.4,0.43
+Plain events /100 (baseline),DL,2023->2024,175,0.425,0.459
+Plain events /100 (baseline),DL,2024->2025,170,0.508,0.547
+Plain events /100 (baseline),LB,All pairs,248,0.415,0.391
+Plain events /100 (baseline),LB,2021->2022,60,0.582,0.473
+Plain events /100 (baseline),LB,2022->2023,65,0.472,0.43
+Plain events /100 (baseline),LB,2023->2024,58,0.244,0.318
+Plain events /100 (baseline),LB,2024->2025,65,0.3,0.322
+Plain events /100 (baseline),CB,All pairs,331,0.431,0.432
+Plain events /100 (baseline),CB,2021->2022,79,0.496,0.474
+Plain events /100 (baseline),CB,2022->2023,86,0.35,0.34
+Plain events /100 (baseline),CB,2023->2024,80,0.436,0.496
+Plain events /100 (baseline),CB,2024->2025,86,0.443,0.44
+Plain events /100 (baseline),S,All pairs,324,0.452,0.448
+Plain events /100 (baseline),S,2021->2022,80,0.408,0.347
+Plain events /100 (baseline),S,2022->2023,81,0.46,0.466
+Plain events /100 (baseline),S,2023->2024,81,0.455,0.482
+Plain events /100 (baseline),S,2024->2025,82,0.444,0.482
